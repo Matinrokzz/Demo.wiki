@@ -27,3 +27,10 @@ step 5 : Run mlflow server
 * Example : mlflow server --backend-store-uri postgresql://postgres:********@127.0.0.1:5432/postgres --default-artifact-root gs://mlflow_warehouse
 
 Run the Basic mlflow.py file and use the GUI
+
+
+
+
+Code in Terminal
+$GOOGLE_APPLICATION_CREDENTIALS
+export GOOGLE_APPLICATION_CREDETENTIALS=/Users/matin-s_mac/Documents/Professional/Sirius/Data Science/Learning/Demand_forecasting/demopurpose-314309-fce38718c3fe.json
